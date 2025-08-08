@@ -6,7 +6,7 @@
 
 
 spark.sql("DROP TABLE IF EXISTS awproducttable")
-
+ram ram
 sql = '''
 CREATE TABLE awproducttable USING CSV OPTIONS (path "/Volumes/workspace/default/sanjeev/student.csv", header "true", inferSchema="true")
 '''
